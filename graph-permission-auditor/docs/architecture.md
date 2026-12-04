@@ -2,9 +2,9 @@
 
 ## Overview
 
-The consolidated runbook design brings permission auditing and additive provisioning into a single Azure Automation interface. Both execution modes share input normalization, authentication, service principal discovery and role resolution. Only the `Set` mode permits directory writes.
+The Azure Automation runbook design supports read-only permission auditing and additive provisioning through parameterized execution modes. Both execution modes share input normalization, authentication, service principal discovery and role resolution. Only the `Set` mode permits directory writes.
 
-The architecture represents a proposed consolidation of two existing runbooks, including strengthened safeguards. The consolidated implementation has not been deployed or runtime-tested.
+This architecture specifies intended runbook behavior. Deployment and runtime validation of the full design are not established.
 
 ## Architecture Diagram
 
@@ -64,7 +64,7 @@ The workflow is additive: it does not revoke permissions, replace existing grant
 | Audit | `Application.Read.All` |
 | Set | `Application.Read.All`, `AppRoleAssignment.ReadWrite.All` |
 
-The design uses a single execution identity with the combined permissions. Audit mode is read-only by control flow, not by the identity's authorization: the identity retains grant capability in either mode. Consequently, restrict permission to start or edit the combined runbook to operators authorized to grant application roles. Azure Automation job submission permissions alone do not provide a mode-specific security boundary. Microsoft Graph application permissions are distinct from Azure resource RBAC.
+The runbook design uses one managed identity with the permissions required for both modes. Audit mode is read-only by control flow, not by the identity's authorization: the identity retains grant capability in either mode. Consequently, restrict permission to start or edit the runbook to operators authorized to grant application roles. Azure Automation job submission permissions alone do not provide a mode-specific security boundary. Microsoft Graph application permissions are distinct from Azure resource RBAC.
 
 Microsoft references: [Read application role assignments](https://learn.microsoft.com/en-us/graph/api/serviceprincipal-list-approleassignments?view=graph-rest-1.0) · [Grant application role assignments](https://learn.microsoft.com/en-us/graph/api/serviceprincipal-post-approleassignments?view=graph-rest-1.0).
 
