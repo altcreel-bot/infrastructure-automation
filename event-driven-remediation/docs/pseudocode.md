@@ -68,7 +68,7 @@ PROCEDURE LaunchRemediationTemplate(template, hostLimit, optionalVariables)
 END PROCEDURE
 ```
 
-The orchestration runbook delegates the AWX launch request to an environment-provided integration helper.
+The orchestration runbook delegates job-template submission to a reusable AWX integration helper.
 
 ## Targeted Remediation Playbook
 
@@ -118,7 +118,7 @@ PROCEDURE CleanAgedFiles(target, retentionPeriod)
 END PROCEDURE
 ```
 
-Apply the general retention period to system temporary files, user-profile temporary files, selected update and management caches, and diagnostic log locations. Individual file deletion errors may be suppressed or reported without failing the job. The current error path does not guarantee service restoration.
+Apply the general retention period to system temporary files, user-profile temporary files, selected update and management caches, and diagnostic log locations. Individual file deletion errors may be suppressed or reported without failing the job. Service restoration is not guaranteed after a terminating cleanup error.
 
 ## Recycle Bin Cleanup
 
