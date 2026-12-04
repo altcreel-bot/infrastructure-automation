@@ -24,3 +24,14 @@ This portfolio contains generalized examples of enterprise infrastructure automa
 ## Connect
 
 [LinkedIn](https://www.linkedin.com/in/michaelpcreel/)
+
+## Architecture
+
+The synchronization engine uses CMDB data and CI relationships
+to derive and reconcile infrastructure configuration across
+enterprise management platforms.
+
+![System Architecture](docs/architecture_updated.drawio.png)
+
+- [Architecture documentation](docs/architecture.md)
+- [Editable architecture diagram](docs/architecture_updated.drawio)
