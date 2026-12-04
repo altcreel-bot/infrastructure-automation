@@ -13,6 +13,13 @@ Key design features include scoped execution, cached API retrieval, configuratio
 
 - [System architecture](cmdb-sync/docs/architecture.md)
 
+### [Azure Arc Lifecycle Automation](azure-arc/)
+
+Ansible-based automation for agent onboarding, service recovery, controlled reinstallation and CMDB-driven resource group migration, with validation and post-migration verification.
+
+- [System architecture](azure-arc/docs/architecture.md)
+- [Lifecycle algorithms (pseudocode)](azure-arc/docs/pseudocode.md)
+
 ## Technologies
 
 PowerShell | Ansible | Azure | Azure Automation | Azure Arc | Active Directory | Microsoft Graph | REST APIs | MECM | Intune
