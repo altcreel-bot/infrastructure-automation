@@ -14,7 +14,3 @@ The initial implementation automates disk space remediation and provides a reusa
 - Ansible AWX
 - PowerShell
 - REST APIs
-
-## Project Status
-
-Portfolio documentation and sanitized implementation examples are in development.
