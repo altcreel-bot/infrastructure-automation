@@ -1,7 +1,8 @@
-
 # Infrastructure Engineering & Automation Portfolio
 
 A collection of enterprise infrastructure automation projects demonstrating systems integration, configuration management, cloud administration and operational engineering.
+
+The original source code cannot be shared due to University of Kansas (KU) policy. Architecture documentation, diagrams and pseudocode are provided to illustrate the engineering approach.
 
 ## Projects
 
