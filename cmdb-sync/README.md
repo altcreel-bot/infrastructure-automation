@@ -15,6 +15,10 @@ PowerShell-based automation that uses CMDB configuration items and relationships
 - Independent maintenance window synchronization.
 - Diagnostic execution and structured error reporting.
 
+## Operational Impact
+
+Execution-scoped API caching and relationship-based processing reduce synchronization runtime from approximately 45 minutes to 3–5 minutes, an approximately 89–93% reduction.
+
 ## Architecture
 
 ![CMDB-Driven Infrastructure Synchronization](docs/architecture_updated.drawio.png)
