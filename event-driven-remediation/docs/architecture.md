@@ -29,7 +29,7 @@ The remediation pipeline converts a low-disk-space monitoring event into a targe
 4. The runbook resolves the hostname using DNS, applies its configured domain suffix when resolution returns an unqualified name, normalizes the inventory limit to lowercase and invokes the AWX template launch integration. Optional extra variables are supported by the runbook interface.
 5. AWX runs the disk-cleanup playbook with the requested host limit. The playbook excludes domain controllers through inventory group membership, measures system-drive capacity, executes the remediation role and measures capacity again.
 
-The AWX launch helper is supplied by the orchestration environment; its internal authentication and API implementation are outside the scope of this architecture description.
+The orchestration runbook invokes a reusable AWX integration helper to submit the job-template launch request.
 
 ## Remediation Workflow
 
