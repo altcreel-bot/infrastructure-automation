@@ -2,9 +2,7 @@
 
 ## Overview
 
-The Azure Automation runbook design supports read-only permission auditing and additive provisioning through parameterized execution modes. Both execution modes share input normalization, authentication, service principal discovery and role resolution. Only the `Set` mode permits directory writes.
-
-This architecture specifies intended runbook behavior. Deployment and runtime validation of the full design are not established.
+The runbook design uses two execution modes: `Audit` for read-only permission reporting and `Set` for additive permission provisioning. Both modes use the same input normalization, authentication, service principal discovery and role resolution workflows. Directory writes are restricted to `Set` mode.
 
 ## Architecture Diagram
 
