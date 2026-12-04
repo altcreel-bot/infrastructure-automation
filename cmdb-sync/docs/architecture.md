@@ -11,7 +11,7 @@ A PowerShell 7 runbook hosted in Azure Automation retrieves configuration items 
 
 ![CMDB-Driven Infrastructure Synchronization](architecture_updated.drawio.png)
 
-[Editable Draw.io diagram](architecture_updated.drawio)
+[Editable Draw.io diagram](architecture_updated.drawio) · [Synchronization algorithm (pseudocode)](pseudocode.md)
 
 ## Platform Integrations
 
@@ -40,7 +40,7 @@ The synchronization engine uses execution-scoped, in-memory caching for configur
 
 Before issuing a REST API request, the engine checks the appropriate cache. Cached data is returned directly when available. Otherwise, a rate-limited API request is issued, and the retrieved data is normalized and cached for subsequent use.
 
-![API Retrieval and Caching](api-caching.drawio.png)
+![API Retrieval and Caching](api-caching_.drawio.png)
 
 [Editable Draw.io diagram](api-caching.drawio)
 
