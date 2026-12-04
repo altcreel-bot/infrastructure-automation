@@ -29,7 +29,7 @@ Monitoring-triggered automation integrating PRTG, Azure Automation and Ansible A
 
 ### [Managed Identity Permission Management](graph-permission-auditor/)
 
-A consolidated Azure Automation runbook design for auditing and granting Microsoft Graph application permissions, with parameterized execution modes, identity validation, additive provisioning and post-assignment verification.
+A parameterized Azure Automation runbook design for auditing and granting Microsoft Graph application permissions, with parameterized execution modes, identity validation, additive provisioning and post-assignment verification.
 
 - [System architecture](graph-permission-auditor/docs/architecture.md)
 - [Permission management algorithms (pseudocode)](graph-permission-auditor/docs/pseudocode.md)
