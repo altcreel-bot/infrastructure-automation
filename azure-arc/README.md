@@ -11,11 +11,13 @@ The automation evaluates agent installation, service health and registration sta
 - CMDB-driven resource group determination.
 - Automated agent installation and onboarding.
 - HIMDS service configuration and recovery settings.
+- Non-destructive agent recovery and disconnected resource assessment.
+- Controlled single-host reinstallation of unregistered agents.
 - State-based workflow selection.
 - Secure credential retrieval through HashiCorp Vault.
 - Azure resource group creation and migration.
 - Non-destructive validation-only execution.
-- Migration eligibility and post-migration verification.
+- Migration eligibility and post-migration resource and extension verification.
 - Native Ansible change and failure reporting.
 
 ## Architecture
@@ -23,6 +25,7 @@ The automation evaluates agent installation, service health and registration sta
 ![Azure Arc Lifecycle Automation](docs/azure-arc-architecture.drawio.png)
 
 - [Architecture documentation](docs/architecture.md)
+- [Lifecycle algorithms (pseudocode)](docs/pseudocode.md)
 - [Editable architecture diagram](docs/azure-arc-architecture.drawio)
 
 ## Technologies
