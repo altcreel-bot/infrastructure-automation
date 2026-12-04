@@ -8,9 +8,9 @@ The automation uses CMDB relationships to determine the desired Azure resource g
 
 ## Architecture Diagram
 
-![Azure Arc Lifecycle Automation](azure-arc-architecture.drawio.png)
+![Azure Arc Lifecycle Automation](azure-arc-architecture_.drawio.png)
 
-[Editable Draw.io diagram](azure-arc-architecture.drawio)
+[Editable Draw.io diagram](azure-arc-architecture_.drawio)
 
 ## Platform Integrations
 
