@@ -1,0 +1,140 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Architecture" id="cmdb-sync">
+    <mxGraphModel dx="2038" dy="1230" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1050" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontColor=#10243A;fontSize=36;fontStyle=1;" value="CMDB-Driven Infrastructure Synchronization" vertex="1">
+          <mxGeometry height="55" width="1480" x="40" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontColor=#10243A;fontSize=20;" value="Automates infrastructure configuration across enterprise management platforms using CMDB data as the source of truth." vertex="1">
+          <mxGeometry height="40" width="1480" x="40" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="source" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DCEBF7;strokeColor=#123D63;strokeWidth=2;fontColor=#10243A;fontSize=17;spacing=10;fontSize=20;" value="&lt;b&gt;TeamDynamix CMDB&lt;/b&gt;&lt;br&gt;&lt;br&gt;Technical service offerings&lt;br&gt;Applications&lt;br&gt;Servers" vertex="1">
+          <mxGeometry height="200" width="270" x="40" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="engine" parent="1" style="rounded=1;html=1;fillColor=#F4F8FC;strokeColor=#123D63;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="565" width="600" x="390" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="enginehead" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#123D63;strokeColor=#123D63;fontColor=#FFFFFF;fontStyle=1;fontSize=20;" value="Azure Automation | PowerShell 7 Runbook" vertex="1">
+          <mxGeometry height="55" width="570" x="405" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="scope" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DCEBF7;strokeColor=#123D63;strokeWidth=2;fontColor=#10243A;fontSize=17;spacing=10;fontStyle=0;" value="&lt;b&gt;Identify in-scope configuration items&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:14px&quot;&gt;Modified-date filtering or targeted CI selection&lt;/font&gt;" vertex="1">
+          <mxGeometry height="66" width="520" x="430" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="build" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DCEBF7;strokeColor=#123D63;strokeWidth=2;fontColor=#10243A;fontSize=17;spacing=10;fontStyle=0;" value="&lt;b&gt;Derive desired configuration&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:14px&quot;&gt;Map CMDB data to platform-specific configuration&lt;/font&gt;" vertex="1">
+          <mxGeometry height="66" width="520" x="430" y="498" as="geometry" />
+        </mxCell>
+        <mxCell id="apply" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DCEBF7;strokeColor=#123D63;strokeWidth=2;fontColor=#10243A;fontSize=17;spacing=10;fontStyle=0;" value="&lt;b&gt;Reconcile target systems&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:14px&quot;&gt;Evaluate existing configuration and apply required changes&lt;/font&gt;" vertex="1">
+          <mxGeometry height="66" width="520" x="430" y="584" as="geometry" />
+        </mxCell>
+        <mxCell id="diag" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontColor=#10243A;fontSize=15;fontStyle=2;" value="Supports non-destructive diagnostic execution" vertex="1">
+          <mxGeometry height="35" width="520" x="430" y="662" as="geometry" />
+        </mxCell>
+        <mxCell id="ad" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DCEBF7;strokeColor=#123D63;strokeWidth=2;fontColor=#10243A;fontSize=17;spacing=10;" value="&lt;b&gt;Active Directory / Group Policy&lt;/b&gt;&lt;br&gt;OU hierarchy and Group Policy targeting" vertex="1">
+          <mxGeometry height="90" width="390" x="1140" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="azure" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DCEBF7;strokeColor=#123D63;strokeWidth=2;fontColor=#10243A;fontSize=17;spacing=10;" value="&lt;b&gt;Azure&lt;/b&gt;&lt;br&gt;Resource group management" vertex="1">
+          <mxGeometry height="90" width="390" x="1140" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="mecm" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DCEBF7;strokeColor=#123D63;strokeWidth=2;fontColor=#10243A;fontSize=17;spacing=10;" value="&lt;b&gt;Microsoft Configuration Manager&lt;/b&gt;&lt;br&gt;Collection management and deployment targeting" vertex="1">
+          <mxGeometry height="90" width="390" x="1140" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="defender" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DCEBF7;strokeColor=#123D63;strokeWidth=2;fontColor=#10243A;fontSize=17;spacing=10;" value="&lt;b&gt;Microsoft Defender for Endpoint&lt;/b&gt;&lt;br&gt;Device tagging" vertex="1">
+          <mxGeometry height="90" width="390" x="1140" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="nexpose" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DCEBF7;strokeColor=#123D63;strokeWidth=2;fontColor=#10243A;fontSize=17;spacing=10;" value="&lt;b&gt;Rapid7 Nexpose&lt;/b&gt;&lt;br&gt;Asset tags" vertex="1">
+          <mxGeometry height="90" width="390" x="1140" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="logs" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DCEBF7;strokeColor=#123D63;strokeWidth=2;fontColor=#10243A;fontSize=17;spacing=10;" value="&lt;b&gt;Execution Logging &amp;amp; Diagnostics&lt;/b&gt;&lt;br&gt;&lt;br&gt;Structured action logs, execution metrics and job status" vertex="1">
+          <mxGeometry height="120" width="590" x="130" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="mw" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DCEBF7;strokeColor=#123D63;strokeWidth=2;fontColor=#10243A;fontSize=17;spacing=10;" value="&lt;b&gt;Maintenance Window Synchronization Runbook&lt;/b&gt;&lt;br&gt;&lt;br&gt;Independently scoped maintenance window synchronization" vertex="1">
+          <mxGeometry height="120" width="420" x="790" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="source" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#123D63;endArrow=block;endFill=1;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.46;" target="engine" value="REST API">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="scopecache" edge="1" parent="1" source="scope" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#123D63;endArrow=block;endFill=1;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="690" y="326" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cachebuild" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#123D63;endArrow=block;endFill=1;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="690" y="392" as="sourcePoint" />
+            <mxPoint x="690" y="412" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="buildapply" edge="1" parent="1" source="build" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#123D63;endArrow=block;endFill=1;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="apply" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="outad" edge="1" parent="1" source="engine" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#123D63;endArrow=block;endFill=1;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.79;entryX=0;entryY=0.5;" target="ad" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1060" y="566" />
+              <mxPoint x="1060" y="195" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="outazure" edge="1" parent="1" source="engine" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#123D63;endArrow=block;endFill=1;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.79;entryX=0;entryY=0.5;" target="azure" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1060" y="566" />
+              <mxPoint x="1060" y="305" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="outmecm" edge="1" parent="1" source="engine" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#123D63;endArrow=block;endFill=1;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.79;entryX=0;entryY=0.5;" target="mecm" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1060" y="566" />
+              <mxPoint x="1060" y="415" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="outdefender" edge="1" parent="1" source="engine" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#123D63;endArrow=block;endFill=1;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.79;entryX=0;entryY=0.5;" target="defender" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1060" y="566" />
+              <mxPoint x="1060" y="525" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="outnexpose" edge="1" parent="1" source="engine" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#123D63;endArrow=block;endFill=1;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.79;entryX=0;entryY=0.5;" target="nexpose" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1060" y="566" />
+              <mxPoint x="1060" y="635" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="logedge" edge="1" parent="1" source="engine" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#123D63;endArrow=block;endFill=1;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.1;exitY=1;entryX=0.55;entryY=0;" target="logs" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mwedge" edge="1" parent="1" source="engine" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#123D63;endArrow=block;endFill=1;fontSize=13;labelBackgroundColor=#FFFFFF;dashed=1;exitX=0.8;exitY=1;entryX=0.25;entryY=0;" target="mw" value="Invoke &amp;amp; monitor">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mwout" edge="1" parent="1" source="mw" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#123D63;endArrow=block;endFill=1;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=1;entryY=0.5;dashed=1;" target="mecm" value="Maintenance windows">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1570" y="850" />
+              <mxPoint x="1570" y="415" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="normalizebuild" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#123D63;endArrow=block;endFill=1;fontSize=13;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="build" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="690" y="478" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bHbQbwhOtHEkljTOVW3R-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DCEBF7;strokeColor=#123D63;strokeWidth=2;fontColor=#10243A;fontSize=17;spacing=10;fontStyle=0;" value="&lt;b&gt;Resolve CI relationships&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:14px&quot;&gt;Discover related services, applications and servers&lt;/font&gt;" vertex="1">
+          <mxGeometry height="66" width="520" x="430" y="412" as="geometry" />
+        </mxCell>
+        <mxCell id="bHbQbwhOtHEkljTOVW3R-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DCEBF7;strokeColor=#123D63;strokeWidth=2;fontColor=#10243A;fontSize=17;spacing=10;fontStyle=0;" value="&lt;b&gt;Retrieve &amp;amp; normalize CMDB data&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:14px&quot;&gt;Cached API retrieval and data consolidation&lt;/font&gt;" vertex="1">
+          <mxGeometry height="66" width="520" x="430" y="326" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
