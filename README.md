@@ -27,6 +27,13 @@ Monitoring-triggered automation integrating PRTG, Azure Automation and Ansible A
 - [System architecture](event-driven-remediation/docs/architecture.md)
 - [Remediation algorithms (pseudocode)](event-driven-remediation/docs/pseudocode.md)
 
+### [Managed Identity Permission Management](graph-permission-auditor/)
+
+A consolidated Azure Automation runbook design for auditing and granting Microsoft Graph application permissions, with parameterized execution modes, identity validation, additive provisioning and post-assignment verification.
+
+- [System architecture](graph-permission-auditor/docs/architecture.md)
+- [Permission management algorithms (pseudocode)](graph-permission-auditor/docs/pseudocode.md)
+
 ## Technologies
 
 PowerShell | Ansible | Azure | Azure Automation | Azure Arc | Active Directory | Microsoft Graph | REST APIs | MECM | Intune
