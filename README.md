@@ -20,6 +20,13 @@ Ansible-based automation for agent onboarding, service recovery, controlled rein
 - [System architecture](azure-arc/docs/architecture.md)
 - [Lifecycle algorithms (pseudocode)](azure-arc/docs/pseudocode.md)
 
+### [Event-Driven Infrastructure Remediation](event-driven-remediation/)
+
+Monitoring-triggered automation integrating PRTG, Azure Automation and Ansible AWX to perform targeted Windows Server disk cleanup, with conditional maintenance and before-and-after capacity reporting.
+
+- [System architecture](event-driven-remediation/docs/architecture.md)
+- [Remediation algorithms (pseudocode)](event-driven-remediation/docs/pseudocode.md)
+
 ## Technologies
 
 PowerShell | Ansible | Azure | Azure Automation | Azure Arc | Active Directory | Microsoft Graph | REST APIs | MECM | Intune
