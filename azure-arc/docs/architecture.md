@@ -88,7 +88,7 @@ The migration workflow:
 
 Machines already aligned with their desired resource group do not require migration.
 
-If local registration verification fails after a successful Azure move, the workflow reports the completed cloud migration separately from the failed local verification and requires manual investigation. It does not automatically roll back, disconnect or re-register the machine. The local verification enhancement has not yet been validated in a live migration.
+If local registration verification fails after a successful Azure move, the workflow reports the completed cloud migration separately from the failed local verification and requires manual investigation. It does not automatically roll back, disconnect or re-register the machine. Local agent verification has not been validated in a live migration.
 
 ### Operational Safeguards
 
