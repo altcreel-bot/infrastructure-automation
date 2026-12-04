@@ -1,6 +1,6 @@
 # Permission Management Algorithms
 
-Language-independent pseudocode for the consolidated Audit/Set runbook design.
+Language-independent pseudocode for managed identity permission auditing and additive provisioning.
 
 ## Runbook Entry Point
 
