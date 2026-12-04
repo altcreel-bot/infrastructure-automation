@@ -12,7 +12,6 @@ PowerShell-based automation that translates CMDB data and relationships into inf
 Key design features include scoped execution, cached API retrieval, configuration reconciliation and structured logging.
 
 - [System architecture](cmdb-sync/docs/architecture.md)
-- [Source code](cmdb-sync/src/)
 
 ## Technologies
 
