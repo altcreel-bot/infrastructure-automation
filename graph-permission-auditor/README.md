@@ -2,9 +2,7 @@
 
 ## Overview
 
-A consolidated Azure Automation runbook design for auditing and granting Microsoft Graph application permissions to managed identities in Microsoft Entra ID. A parameterized execution mode separates read-only reporting from additive permission provisioning while sharing authentication, directory discovery and input validation.
-
-The design builds on two existing PowerShell runbooks and incorporates additional identity validation, assignment safeguards and verification.
+An Azure Automation runbook design for auditing and granting Microsoft Graph application permissions to managed identities in Microsoft Entra ID. A parameterized execution mode separates read-only reporting from additive permission provisioning while sharing authentication, directory discovery and input validation.
 
 ## Key Features
 
