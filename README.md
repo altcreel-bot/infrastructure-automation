@@ -1,16 +1,26 @@
-## Hi there 👋
+# Michael Creel
 
-<!--
-**altcreel-bot/altcreel-bot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Enterprise Systems & Infrastructure Engineer with 14+ years of progressive experience in enterprise IT.
 
-Here are some ideas to get you started:
+My work focuses on infrastructure automation, systems integration, cloud and identity management, and operational engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Areas of Focus
+
+- Enterprise infrastructure engineering
+- Infrastructure automation and configuration management
+- CMDB and ITSM integrations
+- Event-driven remediation
+- Cloud and identity services
+- Infrastructure security and compliance
+
+## Technologies
+
+PowerShell | Ansible | AWX | Azure | Azure Arc | Microsoft Graph | Active Directory | Entra ID | MECM | Intune | REST APIs
+
+## About This Portfolio
+
+This portfolio contains generalized examples of enterprise infrastructure automation and engineering solutions, demonstrating reusable design patterns, systems integration and operational problem-solving.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/michaelpcreel/)
