@@ -1,4 +1,3 @@
-a
 # Azure Arc Lifecycle Automation
 
 ## Overview
