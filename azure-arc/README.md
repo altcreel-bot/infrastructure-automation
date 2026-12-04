@@ -36,7 +36,3 @@ The automation evaluates agent installation, service health and registration sta
 - TeamDynamix CMDB
 - REST APIs
 - Windows Server
-
-## Project Status
-
-Architecture documentation is available. Sanitized implementation examples are in development.
