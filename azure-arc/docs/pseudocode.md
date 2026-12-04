@@ -287,7 +287,7 @@ PROCEDURE VerifyLocalRegistration(expected destination identity)
 END PROCEDURE
 ```
 
-This check runs only after an executed migration and successful cloud-side resource and extension verification. It reports no configuration change. The verification logic has been added to the implementation but has not yet been validated in a live migration.
+This check runs only after an executed migration and successful cloud-side resource and extension verification. It reports no configuration change. Local agent verification has not been validated in a live migration.
 
 ## Operational Reporting
 
