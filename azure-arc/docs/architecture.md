@@ -4,7 +4,7 @@
 
 This solution automates Azure Arc agent lifecycle management and resource group alignment across enterprise Windows Server infrastructure using Ansible and AWX.
 
-The automation uses CMDB relationships to determine the desired Azure resource group, evaluates the current agent installation and registration state, and selects the appropriate onboarding or migration workflow.
+The automation uses CMDB relationships to determine the desired Azure resource group, evaluates the current agent installation and registration state, and selects the appropriate onboarding, recovery or migration workflow.
 
 ## Architecture Diagram
 
@@ -28,11 +28,13 @@ The automation uses CMDB relationships to determine the desired Azure resource g
 - State-based workflow selection.
 - Conditional agent installation and onboarding.
 - Automated HIMDS service configuration and recovery.
+- Non-destructive recovery and disconnected resource assessment.
+- Controlled single-host reinstallation of unregistered agents.
 - Centralized credential management.
 - Non-destructive validation-only execution.
 - Explicit authorization for resource migration.
 - Asynchronous Azure operation monitoring.
-- Post-migration verification.
+- Post-migration cloud resource, extension and local agent registration verification.
 - Native Ansible change and failure reporting.
 
 ### Agent Lifecycle Management
@@ -42,6 +44,12 @@ The automation evaluates the installation and registration state of the Azure Co
 Missing agents are installed when changes are authorized. Existing agents are assessed for connectivity and registration status, and HIMDS service recovery settings are configured to improve operational reliability.
 
 Machines without an existing registration are onboarded to Azure Arc. Machines with a valid existing registration are evaluated for resource group alignment when migration or validation is requested. Unreadable or ambiguous registration states prevent automated onboarding or migration.
+
+### Agent Recovery and Reinstallation
+
+When authorized, recovery attempts restore service health and reassess registration without deleting the cloud resource or resetting the local registration. Persistently disconnected registered machines are assessed for connectivity and cloud resource state. Eligible recovery candidates are reported through AWX, and their existing registrations are preserved.
+
+Agent reinstallation requires explicit authorization, single-host execution and confirmation that no existing resource registration is retained. After removal, the normal installation and onboarding workflow resumes, unless a reboot is required.
 
 ### Resource Group Migration
 
@@ -55,9 +63,13 @@ The migration workflow:
 4. Validates migration eligibility through Azure Resource Manager.
 5. Executes the resource move when explicitly authorized.
 6. Monitors asynchronous Azure operations through completion.
-7. Verifies the destination resource and local agent registration.
+7. Confirms that the destination resource exists, the source resource is absent and the destination extension inventory matches the original extension names.
+8. Retries read-only local agent status checks until the agent reports Connected and its tenant, subscription, resource group and full resource ID match the expected destination.
+9. Reports migration success only after these verification checks pass.
 
 Machines already aligned with their desired resource group do not require migration.
+
+If local registration verification fails after a successful Azure move, the workflow reports the completed cloud migration separately from the failed local verification and requires manual investigation. It does not automatically roll back, disconnect or re-register the machine. The local verification enhancement has not yet been validated in a live migration.
 
 ### Operational Safeguards
 
