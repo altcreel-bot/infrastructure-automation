@@ -37,7 +37,7 @@ The automation authenticates using a Microsoft Entra service principal. Azure RB
 
 Grant only the permissions required for authorized workflows, using scoped built-in or custom roles. Validation requires inspection and move-validation permissions but does not require executing a move. Local agent installation, service management and status inspection are governed separately by Windows permissions.
 
-The table describes capabilities rather than a complete deployable RBAC role definition. Actual assignments depend on resource scope and connectivity configuration.
+Role assignments depend on resource scope and connectivity configuration.
 
 Microsoft references: [Arc onboarding permissions](https://learn.microsoft.com/en-us/azure/azure-arc/servers/onboard-service-principal), [agent prerequisites](https://learn.microsoft.com/en-us/azure/azure-arc/servers/prerequisites), [resource move permissions](https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/move-resource-group-and-subscription), [Azure RBAC management permissions](https://learn.microsoft.com/en-us/azure/role-based-access-control/permissions/management-and-governance).
 
@@ -88,7 +88,7 @@ The migration workflow:
 
 Machines already aligned with their desired resource group do not require migration.
 
-If local registration verification fails after a successful Azure move, the workflow reports the completed cloud migration separately from the failed local verification and requires manual investigation. It does not automatically roll back, disconnect or re-register the machine. Local agent verification has not been validated in a live migration.
+If local registration verification fails after a successful Azure move, the workflow reports the completed cloud migration separately from the failed local verification and requires manual investigation. It does not automatically roll back, disconnect or re-register the machine. Live migration testing is required to validate local agent verification before broader deployment.
 
 ### Operational Safeguards
 
