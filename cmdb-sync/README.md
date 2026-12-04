@@ -22,7 +22,7 @@ PowerShell-based automation that uses CMDB configuration items and relationships
 - [Architecture documentation](docs/architecture.md)
 - [Synchronization algorithm (pseudocode)](docs/pseudocode.md)
 - [Editable architecture diagram](docs/architecture_updated.drawio)
-- [API caching diagram](docs/api-caching.drawio.png)
+- [API caching diagram](docs/api-caching_.drawio.png)
 
 ## Technologies
 
