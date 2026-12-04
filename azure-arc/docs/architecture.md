@@ -10,7 +10,7 @@ The automation uses CMDB relationships to determine the desired Azure resource g
 
 ![Azure Arc Lifecycle Automation](azure-arc-architecture_.drawio.png)
 
-[Editable Draw.io diagram](azure-arc-architecture_.drawio)
+[Editable Draw.io diagram](azure-arc-architecture_.drawio) · [Lifecycle algorithms (pseudocode)](pseudocode.md)
 
 ## Platform Integrations
 
@@ -21,6 +21,25 @@ The automation uses CMDB relationships to determine the desired Azure resource g
 - **Azure Resource Manager:** Resource group management, migration validation and execution.
 - **Azure Connected Machine Agent:** Local agent configuration, registration and status assessment.
 - **Windows Server:** Agent installation, service management and recovery configuration.
+
+## Azure Permissions
+
+The automation authenticates using a Microsoft Entra service principal. Azure RBAC permissions should be scoped to the resources and operations required by the enabled workflows.
+
+| Capability | Required access |
+|---|---|
+| Resource discovery and verification | Read resource groups, Azure Arc machine resources and machine extensions in the relevant source and destination scopes. |
+| Agent onboarding | Azure Connected Machine Onboarding role at the intended resource group; read access to the Arc Private Link Scope when used. |
+| Resource group creation | Resource group write permission at subscription scope when the automation must create missing groups. |
+| Move validation | Permission to validate resource moves at the source resource group. |
+| Resource migration | Move permission at the source resource group and resource group write permission at the destination. |
+| Asynchronous operation monitoring | Read access to the applicable Azure Resource Manager operation status endpoints. |
+
+Grant only the permissions required for authorized workflows, using scoped built-in or custom roles. Validation requires inspection and move-validation permissions but does not require executing a move. Local agent installation, service management and status inspection are governed separately by Windows permissions.
+
+The table describes capabilities rather than a complete deployable RBAC role definition. Actual assignments depend on resource scope and connectivity configuration.
+
+Microsoft references: [Arc onboarding permissions](https://learn.microsoft.com/en-us/azure/azure-arc/servers/onboard-service-principal), [agent prerequisites](https://learn.microsoft.com/en-us/azure/azure-arc/servers/prerequisites), [resource move permissions](https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/move-resource-group-and-subscription), [Azure RBAC management permissions](https://learn.microsoft.com/en-us/azure/role-based-access-control/permissions/management-and-governance).
 
 ## Design Considerations
 
