@@ -56,7 +56,7 @@ The monitoring handler uses managed identity for Azure authentication. Azure acc
 
 Eligibility filtering limits monitoring-triggered execution to Windows system disks. Inventory-based domain controller exclusion adds a second host-level safeguard. Cleanup targets are predefined, file retention rules limit age-based deletion, and bounded execution and existing-task checks control selected maintenance operations.
 
-The current workflow records cleanup warnings and errors, but some failures are handled locally rather than propagated as a failed AWX task. Service restart after a terminating cleanup error is not guaranteed by the current implementation. The final measurement reports capacity rather than asserting that a free-space target has been reached.
+The workflow records cleanup warnings and errors, but some failures are handled locally rather than propagated as a failed AWX task. Service restart after a terminating cleanup error is not guaranteed. The final measurement reports capacity rather than asserting that a free-space target has been reached.
 
 ## Operational Reporting
 
