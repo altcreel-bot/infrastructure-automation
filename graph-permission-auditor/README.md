@@ -13,7 +13,4 @@ The automation improves visibility into application permissions, supports securi
 - Microsoft Entra ID
 - Azure Automation
 - Azure Managed Identities
-
-## Project Status
-
-Portfolio documentation and sanitized implementation examples are in development.
+ 
