@@ -1,3 +1,4 @@
+
 # System Architecture
 
 ## Overview
@@ -8,9 +9,9 @@ A PowerShell 7 runbook hosted in Azure Automation retrieves configuration items 
 
 ## Architecture Diagram
 
-![CMDB-Driven Infrastructure Synchronization](architecture.png)
+![CMDB-Driven Infrastructure Synchronization](architecture_updated.drawio.png)
 
-[Editable architecture diagram](architecture.drawio)
+[Editable Draw.io diagram](architecture_updated.drawio)
 
 ## Platform Integrations
 
@@ -25,12 +26,24 @@ A PowerShell 7 runbook hosted in Azure Automation retrieves configuration items 
 
 - Relationship-based infrastructure configuration.
 - Scoped execution through modified-date filtering or targeted CI selection.
+- Execution-scoped API response caching.
 - Independently scoped maintenance window synchronization.
 - Non-destructive diagnostic execution.
 - Structured logging and execution status reporting.
 
 ### API Retrieval and Caching
 
-The synchronization engine uses execution-scoped, in-memory caching for configuration item records and relationship data. Separate hash tables store normalized API responses, allowing previously retrieved data to be reused throughout relationship traversal and configuration processing.
+The synchronization engine uses execution-scoped, in-memory caching for configuration item records and relationship data. Two separate PowerShell hash tables maintain cached data:
 
-Combined with early relationship scoping, this approach minimizes redundant API requests, reduces the impact of API rate limiting, and improves execution performance while maintaining fresh data between synchronization runs.
+- **Relationship cache:** Stores normalized CI relationship records, indexed by CI ID.
+- **Full CI cache:** Stores complete CI records with normalized attributes, indexed by CI type and ID.
+
+Before issuing a REST API request, the engine checks the appropriate cache. Cached data is returned directly when available. Otherwise, a rate-limited API request is issued, and the retrieved data is normalized and cached for subsequent use.
+
+![API Retrieval and Caching](api-caching.drawio.png)
+
+[Editable Draw.io diagram](api-caching.drawio)
+
+Combined with early relationship scoping, this approach minimizes redundant API requests, reduces the impact of API rate limiting, and improves execution performance.
+
+Caches are initialized for each execution and are not persisted between synchronization runs. Failed full CI retrievals are not cached, allowing subsequent retrieval attempts.
