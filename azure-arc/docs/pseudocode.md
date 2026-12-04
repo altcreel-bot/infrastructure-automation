@@ -257,9 +257,37 @@ PROCEDURE ValidateOrMigrate
     Verify complete destination extension inventory
         matches original extension names
 
+    VerifyLocalRegistration(expected destination identity)
     Report verified migration
 END PROCEDURE
 ```
+
+### Post-Migration Local Agent Verification
+
+```text
+PROCEDURE VerifyLocalRegistration(expected destination identity)
+    Repeat read-only agent status inspection with a bounded retry interval
+
+        IF status is readable AND agent is connected
+           AND tenant and subscription match expected values
+           AND resource group and full resource ID match destination
+            Return verification success
+        END IF
+
+        Retry temporary command failures, unreadable responses
+            and registration state mismatches
+
+    Until verification succeeds or retry budget is exhausted
+
+    IF verification did not succeed
+        Report Azure migration succeeded but local registration is unverified
+        Fail task and require manual investigation
+        Do not roll back, disconnect or re-register
+    END IF
+END PROCEDURE
+```
+
+This check runs only after an executed migration and successful cloud-side resource and extension verification. It reports no configuration change. The verification logic has been added to the implementation but has not yet been validated in a live migration.
 
 ## Operational Reporting
 
