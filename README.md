@@ -6,13 +6,14 @@ The original source code cannot be shared due to University of Kansas (KU) polic
 
 ## Projects
 
-### CMDB-Driven Infrastructure Synchronization
+### [CMDB-Driven Infrastructure Synchronization](cmdb-sync/)
 
 PowerShell-based automation that translates CMDB data and relationships into infrastructure configuration across Active Directory, Azure, Microsoft Configuration Manager and enterprise security platforms.
 
 Key design features include scoped execution, cached API retrieval, configuration reconciliation and structured logging.
 
 - [System architecture](cmdb-sync/docs/architecture.md)
+- [Synchronization algorithm (pseudocode)](cmdb-sync/docs/pseudocode.md)
 
 ### [Azure Arc Lifecycle Automation](azure-arc/)
 
