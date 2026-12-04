@@ -17,7 +17,7 @@ The automation evaluates agent installation, service health and registration sta
 - Secure credential retrieval through HashiCorp Vault.
 - Azure resource group creation and migration.
 - Non-destructive validation-only execution.
-- Migration eligibility and post-migration resource and extension verification.
+- Migration eligibility and post-migration resource, extension and local agent registration verification.
 - Native Ansible change and failure reporting.
 
 ## Architecture
