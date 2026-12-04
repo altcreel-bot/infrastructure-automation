@@ -22,11 +22,11 @@ The automation evaluates agent installation, service health and registration sta
 
 ## Architecture
 
-![Azure Arc Lifecycle Automation](docs/azure-arc-architecture.drawio.png)
+![Azure Arc Lifecycle Automation](docs/azure-arc-architecture_.drawio.png)
 
 - [Architecture documentation](docs/architecture.md)
 - [Lifecycle algorithms (pseudocode)](docs/pseudocode.md)
-- [Editable architecture diagram](docs/azure-arc-architecture.drawio)
+- [Editable architecture diagram](docs/azure-arc-architecture_.drawio)
 
 ## Technologies
 
